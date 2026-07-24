@@ -3,7 +3,7 @@ import type { NewsItem } from "@/types";
 export const news: NewsItem[] = [
   {
     date: "2026-07-05",
-    content: "Joined MTSU as a Graduate Research Assistant",
+    content: "Joined MTSU as a Graduate Research Assistant.",
   },
 
   {
