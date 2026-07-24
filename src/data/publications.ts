@@ -1,18 +1,7 @@
 import type { Publication } from "@/types";
 
 export const publications: Publication[] = [
-  {
-    id: "hossain2026transport",
-    title:
-      "Transport-Corrected Adam: Geometry-Aware Momentum for Adaptive Optimization",
-    authors: ["M. A. Hossain", "Y. Sarker", "M. H. K. Rime"],
-    venue: "Proc. International Conference on Machine Learning (ICML)",
-    venueAbbr: "ICML'26",
-    venueColor: "#c41e3a",
-    year: 2026,
-    selected: true,
-    annotation: "Submitted",
-  },
+  
   {
     id: "bhadra2025dual",
     title:
