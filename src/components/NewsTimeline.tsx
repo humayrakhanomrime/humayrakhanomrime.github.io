@@ -7,7 +7,7 @@ function formatDate(dateStr: string) {
 
 export default function NewsTimeline({ items }: { items: NewsItem[] }) {
   return (
-    <ol className="list-none p-0 space-y-1.5">
+    <ol className="list-none p-0 space-y-2">
       {items.map((item, i) => (
         <li key={i} className="flex items-baseline gap-3 text-sm">
           <time
@@ -16,10 +16,7 @@ export default function NewsTimeline({ items }: { items: NewsItem[] }) {
           >
             {formatDate(item.date)}
           </time>
-          <p
-            className="text-text-secondary min-w-0 flex-1 truncate"
-            title={item.content}
-          >
+          <p className="text-text-secondary min-w-0 flex-1 leading-relaxed wrap-break-word">
             {item.content}
           </p>
         </li>

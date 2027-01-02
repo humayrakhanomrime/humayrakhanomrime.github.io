@@ -1,7 +1,57 @@
 import type { Publication } from "@/types";
 
 export const publications: Publication[] = [
-  
+  {
+    id: "sarker2027node",
+    title:
+      "Does Node-Level Out-of-Distribution Detection Need Stochastic Uncertainty?",
+    authors: [
+      "Y. Sarker",
+      "M. H. K. Rime",
+      "S. R. Fahim",
+      "M. M. Rahman",
+      "M. A. Hossain",
+    ],
+    venue: "Proc. International Conference on Learning Representations (ICLR)",
+    venueAbbr: "ICLR'27 (Main Track)",
+    venueColor: "#00369f",
+    year: 2027,
+    selected: true,
+    bibtex: `@inproceedings{sarker2027node,
+  title={Does Node-Level Out-of-Distribution Detection Need Stochastic Uncertainty?},
+  author={Sarker, Yeahia and Rime, Most. Humayra Khanom and Fahim, Shahriar Rahman and Rahman, Md Maklachur and Hossain, Mohammad Arif},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  url={https://openreview.net/forum?id=jmbgVdHDlL}
+}`,
+  },
+  {
+    id: "hossain2026cognitive",
+    title:
+      "Cognitive Graph Intelligence for Adaptive and Robust DDoS Attack Detection in Next Generation Networks",
+    authors: [
+      "M. A. Hossain",
+      "Y. Sarker",
+      "M. J. Hossain",
+      "M. H. K. Rime",
+      "N. Ansari",
+    ],
+    venue:
+      "IEEE Transactions on Cognitive Communications and Networking, early access",
+    venueAbbr: "TCCN'26",
+    venueColor: "#0d7377",
+    year: 2026,
+    selected: true,
+    bibtex: `@article{hossain2026cognitive,
+  title={Cognitive Graph Intelligence for Adaptive and Robust DDoS Attack Detection in Next Generation Networks},
+  author={Hossain, Mohammad Arif and Sarker, Yeahia and Hossain, Md Jafrin and Rime, Humayra Khanom and Ansari, Nirwan},
+  journal={IEEE Transactions on Cognitive Communications and Networking},
+  year={2026},
+  note={Early access},
+  doi={10.1109/TCCN.2026.3766155},
+  publisher={IEEE}
+}`,
+  },
   {
     id: "bhadra2025dual",
     title:

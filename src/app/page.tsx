@@ -20,7 +20,7 @@ import { buildPageMetadata } from "@/lib/seo";
 const HOME_DESCRIPTION = `${AUTHOR_FULL_NAME} is a ${AUTHOR_JOB_TITLE} at ${AUTHOR_AFFILIATION}. Research interests include graph neural networks, attention mechanisms, intelligent fault diagnosis, and hyperspectral image classification, with peer-reviewed publications in Nature Scientific Reports, IEEE Access, and ICCIT.`;
 
 export const metadata = buildPageMetadata({
-  title: `${SITE_NAME} — ${AUTHOR_JOB_TITLE}`,
+  title: `${SITE_NAME} - ${AUTHOR_JOB_TITLE}`,
   description: HOME_DESCRIPTION,
   path: "/",
   ogType: "profile",

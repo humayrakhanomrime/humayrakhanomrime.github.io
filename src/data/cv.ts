@@ -132,17 +132,46 @@ export const skills: SkillCategory[] = [
   },
 ];
 
+export const professionalActivities = [
+  {
+    title: "Peer Review",
+    entries: [
+      {
+        label: "Peer Reviewer, ISA Transactions (Elsevier)",
+        date: "Aug 2023 – Present",
+      },
+    ],
+  },
+  {
+    title: "Programming Competitions",
+    entries: [
+      {
+        label: "International Collegiate Programming Contest (ICPC) Regional Finalist",
+        date: "2020, 2021",
+      },
+    ],
+  },
+];
+
 export const collaborators: Collaborator[] = [
+  {
+    name: "Prof. Dr. Nirwan Ansari",
+    institution: "New Jersey Institute of Technology",
+  },
+  {
+    name: "Dr. Mohammad Arif Hossain",
+    institution: "Middle Tennessee State University",
+  },
+  {
+    name: "Dr. Shahriar Rahman Fahim",
+    institution: "Oak Ridge National Laboratory",
+  },
+  {
+    name: "Yeahia Sarker",
+    institution: "Middle Tennessee State University",
+  },
   { name: "Prof. Dr. Md. Jakir Hossen", institution: "Multimedia University" },
-  { name: "Md Kishor Morol", institution: "Cornell University" },
-  {
-    name: "Ananta Bijoy Bhadra",
-    institution: "Georgia Southern University",
-  },
-  {
-    name: "Md. Alamgir Hossain",
-    institution: "University of Tennessee",
-  },
+  { name: "Md. Alamgir Hossain", institution: "University of California" },
   {
     name: "Erphan A. Bhuiyan",
     institution: "University of Wisconsin",

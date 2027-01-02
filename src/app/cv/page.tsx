@@ -3,6 +3,7 @@ import {
   education,
   experience,
   skills,
+  professionalActivities,
   collaborators,
 } from "@/data/cv";
 import PageHeader from "@/components/PageHeader";
@@ -177,6 +178,22 @@ export default function CVPage() {
           <SkillCategory key={s.name} skill={s} />
         ))}
       </CVSection>
+
+      {professionalActivities.map(({ title, entries }) => (
+        <CVSection key={title} title={title}>
+          <ul className="space-y-2">
+            {entries.map(({ label, date }) => (
+              <li
+                key={label}
+                className="flex flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3"
+              >
+                <span className="text-sm text-text-primary">{label}</span>
+                {date && <span className="text-xs text-text-muted">{date}</span>}
+              </li>
+            ))}
+          </ul>
+        </CVSection>
+      ))}
 
       <CVSection title="Collaborators">
         {collaborators.map((c) => (

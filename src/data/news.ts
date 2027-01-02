@@ -2,8 +2,20 @@ import type { NewsItem } from "@/types";
 
 export const news: NewsItem[] = [
   {
+    date: "2026-12-17",
+    content:
+      'Paper "Does Node-Level Out-of-Distribution Detection Need Stochastic Uncertainty?" accepted to ICLR\'27 (Main Track).',
+  },
+  {
+    date: "2026-12-10",
+    content:
+      "Paper on cognitive graph intelligence for DDoS attack detection in next-generation networks accepted to IEEE Transactions on Cognitive Communications and Networking (TCCN).",
+  },
+  
+  {
     date: "2026-07-05",
-    content: "Joined MTSU as a Graduate Research Assistant.",
+    content:
+      "Joined Middle Tennessee State University as a Graduate Research and Teaching Assistant.",
   },
 
   {

@@ -17,8 +17,8 @@ export default function ResearchInterests({
               {item.title}
             </span>
             <span className="text-text-secondary text-sm break-words">
-              {" "}
-              &mdash; {item.description}
+              {" - "}
+              {item.description}
             </span>
           </div>
         </div>
